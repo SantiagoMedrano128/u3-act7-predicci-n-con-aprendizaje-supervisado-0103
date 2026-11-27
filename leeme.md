@@ -6,6 +6,7 @@ El es una técnica de IA donde entrenamos un modelo con datos (entrada + respues
 ## ⚽ 5. Deportes y Rendimiento Físico
 | # | Variable Objetivo ($y$) — *Lo que predecimos* | Variable Predictora ($X$) — *Dato de entrada* |
 # | **41** | Número de asistencias | Minutos jugados |
+![alt text](image-2.png)
 ## Prediccion de aasistencias a partir de minutos jugados
 ![alt text](image.png)
 ![alt text](image-1.png)
